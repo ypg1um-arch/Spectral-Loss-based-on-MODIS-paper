@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Our method against MODIS, KIRC miRNA labels removed from training (mean $\pm$ standard deviation, 5 seeds). MODIS does not use bridges, so its two rows are the same runs.}
+\label{tab:main}
+\begin{tabular}{lcccccc}
+\hline
+ & Balanced acc. & KIRC miRNA recall & NMI & ARI & Transl. error & Train-mean error \\
+\hline
+v2 (ours), 5\% connected & $0.933 \pm 0.004$ & $0.975 \pm 0.005$ & $0.889 \pm 0.007$ & $0.881 \pm 0.008$ & $0.539 \pm 0.010$ & $0.518 \pm 0.000$ \\
+MODIS, 5\% connected & $0.948 \pm 0.005$ & $0.054 \pm 0.076$ & $0.919 \pm 0.006$ & $0.911 \pm 0.008$ & $0.553 \pm 0.029$ & $0.518 \pm 0.000$ \\
+v2 (ours), 30\% connected & $0.979 \pm 0.002$ & $0.981 \pm 0.000$ & $0.949 \pm 0.003$ & $0.954 \pm 0.003$ & $0.416 \pm 0.003$ & $0.518 \pm 0.000$ \\
+MODIS, 30\% connected & $0.948 \pm 0.005$ & $0.054 \pm 0.076$ & $0.919 \pm 0.006$ & $0.911 \pm 0.008$ & $0.553 \pm 0.029$ & $0.518 \pm 0.000$ \\
+\hline
+\end{tabular}
+\end{table}
